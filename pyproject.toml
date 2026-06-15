@@ -1,0 +1,15 @@
+[project]
+name = "zendesk-live-mcp"
+version = "1.0.0"
+description = "Read-only live Zendesk MCP reporting server"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+zendesk-live-mcp = "zendesk_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["zendesk_mcp*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,29 @@
+# Credentials and local runtime configuration
+.env
+config.json
+
+# Live Zendesk data and metadata caches
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.build-venv/
+
+# Build output
+build/
+dist/
+*.spec
+*.exe
+*.zip
+*.sha256.txt
+package_assets/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

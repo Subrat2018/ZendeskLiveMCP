@@ -1,0 +1,9 @@
+{
+  "default_months": 6,
+  "max_months": 12,
+  "export_page_size": 100,
+  "report_cache_ttl_seconds": 1800,
+  "request_delay_ms": 100,
+  "timeout_seconds": 60,
+  "cache_ttl_seconds": 86400
+}
