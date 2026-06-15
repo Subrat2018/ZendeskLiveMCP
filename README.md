@@ -252,8 +252,8 @@ Replace `AGENT NAME` with the required Zendesk assignee.
 
 ```text
 Use build_ticket_dashboard exactly once.
-Create a dashboard for assignee Zenato covering the last 3 months.
-Apply one filter: Assignee equals Zenato.
+Create a dashboard for assignee Tom covering the last 3 months.
+Apply one filter: Assignee equals Tom.
 Use Customer, Status, Priority, and Created Month as dimensions.
 Do not make separate MCP calls.
 Highlight the main customers handled by this agent and the ticket status and priority mix.
@@ -288,7 +288,7 @@ Do not present conclusions unless completeness.status is passed.
 ```text
 Use build_ticket_dashboard exactly once for the last 6 months.
 Apply one filter: Environment equals Production.
-Use MATRIXX Impact, Priority, Status, Component, and Created Month as dimensions.
+Use Impact, Priority, Status, Component, and Created Month as dimensions.
 Use limit_per_section 20.
 Do not make separate MCP calls.
 Focus the summary on high-impact production risks and recurring components.
